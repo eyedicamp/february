@@ -152,7 +152,7 @@
       <button class="btn" id="noBtn" aria-label="No">No 🙈</button>
     </div>
 
-    <div class="result" id="result">Yay! 💘 이번 발렌타인은 너랑 함께!</div>
+    <div class="result" id="result">Yay! 💘 이번 발렌타인은 자기랑 함께!</div>
     <div class="footer">made with love</div>
   </div>
 
@@ -197,7 +197,7 @@
       // 2) 최소 크기 유지(12), 최대 크기 3배(기존 28 -> 84)
       // 기존: 12 + random*16  => max 28
       // 변경: 12 + random*72  => max 84
-      h.style.fontSize = (12 + Math.random() * 72) + 'px';
+      h.style.fontSize = (12 + Math.random() * 48) + 'px';
 
       heartBg.appendChild(h);
     }
@@ -365,7 +365,7 @@
     yesBtn.addEventListener('click', () => {
       result.classList.add('show');
       yesBtn.textContent = 'Yessss! 🥰';
-      subtitle.textContent = "역시 너라면 그렇게 말해줄 줄 알았어 💞";
+      subtitle.textContent = "역시 자기라면 그렇게 말해줄 줄 알았어 💞";
     });
 
     window.addEventListener('load', setInitialNoSymmetric);
@@ -377,3 +377,4 @@
   </script>
 </body>
 </html>
+
